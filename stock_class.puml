@@ -1,37 +1,24 @@
 @startuml
 
-package "location.py" {
-    class Location {
-        type: LocationType
-    }
-
-    ENUM "LocationType" {
-        Supplier
-        Customer
-        Lost and Found
-        Warehouse
-        Storage
-        Production
-        Drop
-        View
-    }
+class Location {
+    type: LocationType
 }
 
-package "move.py" {
-    class Move
+ENUM "LocationType" {
+    Supplier
+    Customer
+    Lost and Found
+    Warehouse
+    Storage
+    Production
+    Drop
+    View
 }
 
-package "inventory.py" {
-    class Inventory
-}
-
-package "period.py" {
-    class Period
-}
-
-package "product.py" {
-    class ProductQuantities
-}
+class Move
+class Inventory
+class Period
+class ProductQuantities
 
 package "shipment.py" {
     class Shipment
