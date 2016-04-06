@@ -8,5 +8,5 @@
 [[images/supplier_shipment_state.png]]
 #### Customer Shipment UML State Diagram
 [[images/customer_shipment_state.png]]
-
-
+#### Internal Shipment UML State Diagram
+[[images/internal_shipment_state.png]]
