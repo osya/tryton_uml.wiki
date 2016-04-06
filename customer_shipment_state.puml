@@ -1,0 +1,11 @@
+@startuml
+[*] --> Draft
+Draft --> Waiting
+Waiting --> Assigned
+Assigned --> Packed
+Packed --> Done
+Draft --> Cancel
+Waiting --> Cancel
+Assigned --> Cancel
+Packed --> Cancel
+@enduml
