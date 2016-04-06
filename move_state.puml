@@ -1,0 +1,10 @@
+@startuml
+
+[*] --> Draft
+state Draft
+state Assigned
+state Done
+state Cancel
+state Staging
+
+@enduml

@@ -1,26 +1,43 @@
 @startuml
 
-abstract class AbstractList
-abstract AbstractCollection
-interface List
-interface Collection
+package "location.py" {
+    class Location {
+        type: LocationType
+    }
 
-List <|-- AbstractList
-Collection <|-- AbstractCollection
-
-Collection <|- List
-AbstractCollection <|- AbstractList
-AbstractList <|-- ArrayList
-
-class ArrayList {
-Object[] elementData
-size()
+    ENUM "LocationType" {
+        Supplier
+        Customer
+        Lost and Found
+        Warehouse
+        Storage
+        Production
+        Drop
+        View
+    }
 }
 
-enum TimeUnit {
-DAYS
-HOURS
-MINUTES
+package "move.py" {
+    class Move
+}
+
+package "inventory.py" {
+    class Inventory
+}
+
+package "period.py" {
+    class Period
+}
+
+package "product.py" {
+    class ProductQuantities
+}
+
+package "shipment.py" {
+    class Shipment
+    class SupplierShipment
+    class CustomerShipment
+    class InternalShipment
 }
 
 @enduml
