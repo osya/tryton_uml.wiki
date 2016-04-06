@@ -7,6 +7,6 @@
 #### Supplier Shipment UML State Diagram
 [[images/supplier_shipment_state.png]]
 #### Customer Shipment UML State Diagram
-[[images/customerr_shipment_state.png]]
+[[images/customer_shipment_state.png]]
 
 
