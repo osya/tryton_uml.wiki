@@ -1,10 +1,13 @@
 @startuml
 
 [*] --> Draft
-state Draft
-state Assigned
-state Done
-state Cancel
+Draft --> Assigned
+Assigned --> Done
+Draft --> Cancel
+Assigned --> Cancel
+Cancel --> Assigned
+Cancel --> Draft
+
 state Staging
 
 @enduml

@@ -4,3 +4,6 @@
 [[images/location_state.png]]
 #### Move UML State Diagram
 [[images/move_state.png]]
+#### Supplier Shipment UML State Diagram
+[[supplier_shipment_state.png]]
+

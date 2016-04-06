@@ -1,12 +1,9 @@
 @startuml
 
 [*] --> Supplier
-state Supplier
-state Customer
-state "Lost and Found"
-state Warehouse
 Supplier --> Warehouse
 Warehouse --> Customer
+state "Lost and Found"
 state Storage
 state Production
 state Drop

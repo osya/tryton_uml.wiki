@@ -1,0 +1,6 @@
+@startuml
+[*] --> Draft
+Draft --> Received
+Received --> Done
+Done --> Cancel
+@enduml
