@@ -1,7 +1,19 @@
 @startuml
 
+ModelSQL <|-- Location
+ModelSQL <|-- Move
+ModelSQL <|-- ProductQuantitiesByWarehouse
+ModelSQL <|-- ShipmentIn
+ModelSQL <|-- ShipmentOut
+ModelSQL <|-- ShipmentInternal
+
 class Location {
     type: LocationType
+    get_warehouse()
+    get_quantity()
+    get_cost_value()
+    create()
+    write()
 }
 
 ENUM "LocationType" {
@@ -15,16 +27,68 @@ ENUM "LocationType" {
     View
 }
 
-class Move
+class Move {
+    draft()
+    assign()
+    do()
+    cancel()
+    create()
+    write()
+    delete()
+    pick_product()
+    compute_quantities_query()
+    compute_quantities()
+}
 class Inventory
 class Period
-class ProductQuantities
+class ProductQuantitiesByWarehouse {
+    get_quantity()
+}
 
-package "shipment.py" {
-    class Shipment
-    class SupplierShipment
-    class CustomerShipment
-    class InternalShipment
+class ShipmentIn {
+    get_incoming_moves()
+    set_incoming_moves()
+    get_inventory_moves()
+    set_inventory_moves()
+    create()
+    write()
+    create_inventory_moves()
+    delete()
+    cancel()
+    draft()
+    receive()
+    done()
+}
+
+class ShipmentOut {
+    get_outgoing_moves()
+    ыуе_outgoing_moves()
+    get_inventory_moves()
+    set_inventory_moves()
+    get_origins()
+    draft()
+    wait()
+    assign()
+    pack()
+    done()
+    cancel()
+    create()
+    write()
+    copy()
+    delete()
+}
+
+class ShipmentInternal {
+    create()
+    delete()
+    draft()
+    wait()
+    assign()
+    done()
+    cancel()
+    assign_wizard()
+    assign_try()
+    assign_force()
 }
 
 @enduml
